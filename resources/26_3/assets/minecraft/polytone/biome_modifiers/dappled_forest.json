@@ -1,0 +1,13 @@
+{
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#7fa2ff",
+    "minecraft:visual/fog_color": "#bfd7ff",
+    "minecraft:visual/water_fog_color": "#3c5256"
+  },
+  "dry_foliage_color": 6173467,
+  "fog_color": 12572671,
+  "grass_color": 13527093,
+  "sky_color": 8364799,
+  "water_color": 5402999,
+  "water_fog_color": 3953238
+}

@@ -1,0 +1,9 @@
+{
+  "animation": {
+    "frametime": 4,
+    "interpolate": true
+  },
+  "texture": {
+    "alpha_cutoff_bias": 0.1
+  }
+}

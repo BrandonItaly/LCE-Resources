@@ -24,6 +24,7 @@
       1,
       3
     ],
-    "frametime": 300
+    "frametime": 300,
+    "interpolate": true
   }
 }

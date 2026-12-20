@@ -1,6 +1,6 @@
 {
   "animation": {
-    "interpolate": false,
+    "frametime": 10,
     "frames": [
       0,
       4,
@@ -14,7 +14,6 @@
       1,
       5,
       7
-    ],
-    "frametime": 10
+    ]
   }
 }

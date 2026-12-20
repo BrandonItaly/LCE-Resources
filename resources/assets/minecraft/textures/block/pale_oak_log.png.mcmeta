@@ -273,6 +273,7 @@
       15,
       16
     ],
-    "frametime": 1
+    "frametime": 1,
+    "interpolate": true
   }
 }

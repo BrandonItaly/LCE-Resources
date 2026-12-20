@@ -1,0 +1,9 @@
+{
+  "overrides": {
+    "ice_caves": {
+      "water_color": "#4677af",
+      "water_fog_color": "#3e6ca0",
+      "water_transparency": 1.0
+    }
+  }
+}

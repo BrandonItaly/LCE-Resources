@@ -1,0 +1,9 @@
+{
+  "overrides": {
+    "dappled_forest": {
+      "water_color": "#527177",
+      "water_fog_color": "#3c5256",
+      "water_transparency": 1.0
+    }
+  }
+}

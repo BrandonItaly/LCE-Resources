@@ -1,0 +1,8 @@
+//This should be used in Polytone colors.json, but the mod is currently broken when these colors are used.
+{
+  "special_grass_color":{
+    "swamp_dark": "0xffffecbb",
+    "swamp_light": "0xfffaf8de",
+    "dark_forest": "0xff909da3" // Modifier color, not grass color
+  }
+}

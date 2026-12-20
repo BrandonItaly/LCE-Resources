@@ -22,6 +22,15 @@
         ]
       },
       {
+        "directory": "1_21_2",
+        "min_format": 42,
+        "max_format": 999,
+        "formats": [
+          42,
+          999
+        ]
+      },
+      {
         "directory": "1_21_2_shaders",
         "min_format": 42,
         "max_format": 62,
@@ -119,12 +128,30 @@
           97,
           97
         ]
+      },
+      {
+        "directory": "26_4",
+        "min_format": 104,
+        "max_format": 999,
+        "formats": [
+          104,
+          999
+        ]
+      },
+      {
+        "directory": "26_4_shaders",
+        "min_format": 104,
+        "max_format": 104,
+        "formats": [
+          104,
+          104
+        ]
       }
     ]
   },
   "meta": {
     "converted_from": "bedrock",
-    "conversion_date": "2026-09-17T01:02:12.743Z",
+    "conversion_date": "2026-12-20T11:35:31.963Z",
     "original_uuid": "ce292d20-42e1-4873-a721-06507dbd54d4",
     "min_engine_version": "1.26.30",
     "original_version": "1.0.56"
