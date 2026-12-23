@@ -24,21 +24,19 @@ out float cylindricalVertexDistance;
 out vec4 vertexColor;
 out vec2 texCoord0;
 
+#moj_import <minecraft:color_overrides.glsl>
 #moj_import <minecraft:text_colors_utils.glsl>
 
 void main() {
+    vec4 textColor = vec4(replaceTextColor(Color.rgb), Color.a);
     gl_Position = ProjMat * ModelViewMat * vec4(Position, 1.0);
 
 #if !defined(IS_GUI) && !defined(IS_SEE_THROUGH)
     sphericalVertexDistance = fog_spherical_distance(Position);
     cylindricalVertexDistance = fog_cylindrical_distance(Position);
-    vertexColor = Color * sample_lightmap(Sampler2, UV2);
-    if (sphericalVertexDistance > 1.0) {
-        applyTextColors();
-    }
+    vertexColor = textColor * sample_lightmap(Sampler2, UV2);
 #else
-    vertexColor = Color;
-    applyTextColors();
+    vertexColor = textColor;
 #endif
     texCoord0 = UV0;
 }

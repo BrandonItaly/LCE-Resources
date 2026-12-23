@@ -32,7 +32,9 @@ out vec4 fragColor;
 
 void main() {
     vec4 color = texture(Sampler0, texCoord0);
-    if ( color.a == 0.0 ) discard;
+#ifndef ALPHA_CUTOUT
+    if (color.a == 0.0) discard;
+#endif
 #ifdef ALPHA_CUTOUT
     if (color.a < ALPHA_CUTOUT) {
         discard;

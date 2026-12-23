@@ -70,7 +70,9 @@ vec4 calculateFinalColor(vec4 color) {
 
 void main() {
     vec4 color = texture(Sampler0, texCoord0);
+#ifndef ALPHA_CUTOUT
     if (color.a == 0.0) discard;
+#endif
 
     #ifdef OIT_ADDITIVE
     color.a = min(0.99, color.a);
